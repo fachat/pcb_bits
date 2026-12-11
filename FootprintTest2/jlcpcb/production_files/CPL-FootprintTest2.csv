@@ -1,0 +1,7 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+J2,Micro_SD_Card_Det2,microSD_HC_Molex_104031-0811,150.175,-44.509,0.0,top
+J3,DIN-6,DIN6PIEC_1,192.659,-48.7114,0.0,top
+J4,DIN-6,DIN6PIEC_2,215.011,-48.346,0.0,top
+J5,Micro_SD_Card_Det2,microSD_HC_Molex_47219-2001,118.872,-44.834,0.0,top
+J6,Micro_SD_Card_Det2,microSD_HC_Hirose_DM3D-SF,135.261,-44.648,180.0,top
+J7,Micro_SD_Card_Det2,microSD_HC_Hirose_DM3AT-SF-PEJM5,101.092,-46.654,180.0,top
