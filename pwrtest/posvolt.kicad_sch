@@ -2763,7 +2763,7 @@
 		)
 		(uuid "aaf8aad3-3a5a-48a8-9ae2-50acd599ea6f")
 	)
-	(text "USB-C Power Delivery Adapter 1.5A"
+	(text "USB-C Power Delivery Adapter 1.6A"
 		(exclude_from_sim no)
 		(at 226.695 170.18 0)
 		(effects

@@ -1860,7 +1860,7 @@
 		)
 		(uuid "2b1f9c91-5047-423a-8739-6ff1451cd3a6")
 	)
-	(text "USB-C Power Delivery Adapter 1.5A\n"
+	(text "USB-C Power Delivery Adapter 1.6A\n"
 		(exclude_from_sim no)
 		(at 226.695 170.815 0)
 		(effects

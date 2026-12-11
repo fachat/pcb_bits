@@ -47,15 +47,11 @@ D6,LED,D_0805_2012Metric_Pad1.15x1.40mm_HandSolder,108.585,-50.419,0.0,top
 D7,LED,D_0805_2012Metric_Pad1.15x1.40mm_HandSolder,92.837,-50.419,0.0,top
 D8,LED,D_0805_2012Metric_Pad1.15x1.40mm_HandSolder,155.067,-52.578,0.0,top
 D9,LED,D_0805_2012Metric_Pad1.15x1.40mm_HandSolder,80.518,-75.438,90.0,top
-H1,MountingHole,MountingHole_3.2mm_M3_DIN965,81.534,-38.1,0.0,top
-H2,MountingHole,MountingHole_3.2mm_M3_DIN965,81.534,-95.25,0.0,top
-H3,MountingHole,MountingHole_3.2mm_M3_DIN965,181.61,-38.1,0.0,top
-H4,MountingHole,MountingHole_3.2mm_M3_DIN965,181.61,-95.25,0.0,top
-J1,Conn_01x04,TE_MATE-N-LOK_350211-1_1x04_P5.08mm_Vertical,179.772,-73.914,-90.0,top
 J3,USB_C_Receptacle_USB2.0_16P,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,81.622,-84.582,-90.0,top
 J5,Screw_Terminal_01x03,TermBlock HB9500-3P,100.457,-43.688,180.0,top
 J6,Screw_Terminal_01x03,TermBlock HB9500-3P,131.445,-43.688,180.0,top
 J7,Screw_Terminal_01x03,TermBlock HB9500-3P,162.306,-43.688,180.0,top
+JP2,Jumper_2_Open,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,90.932,-90.5764,-90.0,top
 L1,4.7uH,L_APV_ANR4030,110.9,-96.0,90.0,top
 L2,15uH,L_APV_APH0630,99.25,-61.5,180.0,top
 L3,4.7uH,L_APV_ANR4030,148.336,-86.9565,0.0,top
@@ -67,6 +63,7 @@ Q4,BC857,SOT-23,161.798,-63.754,180.0,top
 Q5,BC857,SOT-23,173.101,-64.008,180.0,top
 Q7,BC847,SOT-23,141.1,-67.4,180.0,top
 Q8,BC847,SOT-23,142.1,-62.4,180.0,top
+R1,5.1k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,97.3836,-88.8492,90.0,top
 R10,1.1k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,110.0,-71.25,0.0,top
 R11,36k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,134.969,-78.105,0.0,top
 R12,1k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,146.1,-56.8,0.0,top
@@ -77,6 +74,7 @@ R16,680,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,137.569,-85.1425,-90.0,top
 R17,47k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,92.4,-57.6,0.0,top
 R18,10k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,92.4052,-59.2836,0.0,top
 R19,2k3,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,152.781,-85.8135,0.0,top
+R2,5.1k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,95.504,-88.8511,90.0,top
 R20,680,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,92.4052,-64.262,0.0,top
 R21,8.2k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,138.369,-89.1425,0.0,top
 R22,10k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,134.369,-89.1425,0.0,top
@@ -86,8 +84,7 @@ R25,0,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,131.8,-73.8,180.0,top
 R26,0,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,129.2,-57.0,180.0,top
 R27,0,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,120.2,-92.0,180.0,top
 R28,0,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,120.2,-88.8,180.0,top
-R29,"1k, >=0.3W",R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,93.4,-74.4,0.0,top
-R30,10k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,91.4,-76.8,0.0,top
+R3,100k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,87.884,-90.7288,90.0,top
 R31,2k7,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,160.655,-76.581,90.0,top
 R32,24k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,168.402,-67.721,0.0,top
 R33,2k2,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,130.7338,-84.4165,0.0,top
@@ -137,4 +134,4 @@ U5,L7905,TO-252-3_TabPin2,116.5,-63.59,270.0,top
 U6,TL431DBZ,SOT-23,133.769,-81.1425,0.0,top
 U7,TL431DBZ,SOT-23,88.519,-59.309,180.0,top
 U8,TL431DBZ,SOT-23,138.684,-92.4175,180.0,top
-U9,CH224K,SSOP-10-1EP_3.9x4.9mm_P1mm_EP2.1x3.3mm,97.6,-78.6,90.0,top
+U9,IP2721,TSSOP-16_4.4x5mm_P0.65mm,90.2559,-95.9612,270.0,top
