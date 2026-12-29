@@ -9,7 +9,7 @@ C15,100n,C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,94.5,-69.0,90.0,top
 C16,22u,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,123.5,-58.25,180.0,top
 C17,10u,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,119.0,-71.25,180.0,top
 C18,100n,C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,111.0,-57.75,180.0,top
-C19,22u,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,163.957,-82.042,-90.0,top
+C19,22u,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,166.751,-83.566,180.0,top
 C2,100n,C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,105.25,-99.0,180.0,top
 C3,22u,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,120.25,-96.0,-90.0,top
 C4,22u,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,116.4,-96.0,-90.0,top
@@ -31,7 +31,7 @@ D11,1N4148,D_SOD-323_HandSoldering,145.7,-64.0,0.0,top
 D12,1N4148,D_SOD-323_HandSoldering,145.796,-66.675,0.0,top
 D13,LED,D_0805_2012Metric_Pad1.15x1.40mm_HandSolder,92.837,-52.578,0.0,top
 D14,LED,D_0805_2012Metric_Pad1.15x1.40mm_HandSolder,108.585,-52.578,0.0,top
-D15,1N5819WS,D_SOD-323,159.385,-81.28,-90.0,top
+D15,B340A,D_SMA_Handsoldering,162.56,-80.264,180.0,top
 D16,LED,D_0805_2012Metric_Pad1.15x1.40mm_HandSolder,123.571,-50.546,0.0,top
 D17,LED,D_0805_2012Metric_Pad1.15x1.40mm_HandSolder,123.571,-52.705,0.0,top
 D18,LED,D_0805_2012Metric_Pad1.15x1.40mm_HandSolder,140.462,-52.705,0.0,top
@@ -43,6 +43,10 @@ D6,LED,D_0805_2012Metric_Pad1.15x1.40mm_HandSolder,108.585,-50.419,0.0,top
 D7,LED,D_0805_2012Metric_Pad1.15x1.40mm_HandSolder,92.837,-50.419,0.0,top
 D8,LED,D_0805_2012Metric_Pad1.15x1.40mm_HandSolder,155.067,-52.578,0.0,top
 D9,LED,D_0805_2012Metric_Pad1.15x1.40mm_HandSolder,80.518,-75.438,90.0,top
+H1,MountingHole,MountingHole_3.2mm_M3_DIN965,81.534,-38.1,0.0,top
+H2,MountingHole,MountingHole_3.2mm_M3_DIN965,81.534,-95.25,0.0,top
+H3,MountingHole,MountingHole_3.2mm_M3_DIN965,181.61,-38.1,0.0,top
+H4,MountingHole,MountingHole_3.2mm_M3_DIN965,181.61,-95.25,0.0,top
 J1,Conn_01x04,TE_MATE-N-LOK_350211-1_1x04_P5.08mm_Vertical,179.772,-73.914,-90.0,top
 J3,USB_C_Receptacle_USB2.0_16P,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,81.622,-84.582,-90.0,top
 J5,Screw_Terminal_01x03,TermBlock HB9500-3P,100.457,-43.688,180.0,top
@@ -68,7 +72,7 @@ R15,68,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,156.464,-76.581,-90.0,top
 R16,680,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,144.3,-84.8,-90.0,top
 R17,47k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,92.4,-57.6,0.0,top
 R18,10k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,92.4052,-59.2836,0.0,top
-R19,2k3,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,159.512,-85.471,0.0,top
+R19,2k2,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,159.49,-86.42,0.0,top
 R20,680,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,92.4052,-64.262,0.0,top
 R21,8.2k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,145.1,-88.8,0.0,top
 R22,10k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,141.1,-88.8,0.0,top
@@ -104,11 +108,12 @@ R5,420,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,171.323,-54.61,180.0,top
 R50,2k2,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,168.2605,-64.4035,180.0,top
 R51,2k2,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,168.2605,-61.468,0.0,top
 R52,680,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,172.847,-60.833,0.0,top
-R53,4k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,157.099,-68.102,180.0,top
+R53,2k2,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,157.099,-68.102,180.0,top
 R54,10k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,157.099,-70.612,0.0,top
 R55,2k2,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,157.099,-64.77,0.0,top
 R56,2k2,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,157.099,-61.722,0.0,top
 R57,680,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,161.417,-59.944,0.0,top
+R58,100,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,159.51,-84.76,180.0,top
 R6,2k2,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,146.3,-84.8,-90.0,top
 R7,5.1k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,82.713,-75.438,90.0,top
 R8,100k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,104.75,-93.0,0.0,top

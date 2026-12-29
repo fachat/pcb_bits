@@ -2648,9 +2648,19 @@
 		)
 		(uuid "2497fb20-38e2-42ea-b816-f161a9a9f659")
 	)
-	(text "1.4A:\n- add 3.3V and 9V\n- proper terminal blocks"
+	(text "R19+R58 make up 2.3k\nbut are more standard\nparts"
 		(exclude_from_sim no)
-		(at 44.45 189.23 0)
+		(at 224.028 137.668 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4daecea6-480b-412e-adc2-f94286103b21")
+	)
+	(text "1.4A:\n- add 3.3V and 9V\n- proper terminal blocks\n1.4B:\n- R19 split into two\n  basic resistor values"
+		(exclude_from_sim no)
+		(at 21.336 175.006 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -2689,7 +2699,7 @@
 		)
 		(uuid "aaf8aad3-3a5a-48a8-9ae2-50acd599ea6f")
 	)
-	(text "USB-C Power Delivery Adapter 1.4A"
+	(text "USB-C Power Delivery Adapter 1.4B"
 		(exclude_from_sim no)
 		(at 226.695 170.18 0)
 		(effects
@@ -2739,7 +2749,7 @@
 		)
 		(uuid "f7d3f9e4-7110-423f-9f5d-fc7db9182ad1")
 	)
-	(text "USB-C-PWR-V1.4A-20260909"
+	(text "USB-C-PWR-V1.4B-20261229"
 		(exclude_from_sim no)
 		(at 219.71 177.8 0)
 		(effects
@@ -2846,6 +2856,12 @@
 		(uuid "554f72ad-c1f3-42f3-80d8-ccff5a71b2d2")
 	)
 	(junction
+		(at 217.805 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "56288a56-1ce5-49af-8bb5-483f4f56c10c")
+	)
+	(junction
 		(at 105.41 76.835)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2870,7 +2886,7 @@
 		(uuid "712eb053-a299-4758-8ee1-d02f0142c0fc")
 	)
 	(junction
-		(at 212.725 108.585)
+		(at 210.82 108.585)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "72099341-799d-4a3f-a2b5-9e8bc202bb28")
@@ -2886,6 +2902,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "93e500c1-b133-4c03-879c-61325fc1a17e")
+	)
+	(junction
+		(at 212.725 125.095)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "940f72e6-8701-4f62-b582-7642906a102f")
 	)
 	(junction
 		(at 101.6 110.49)
@@ -2904,12 +2926,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a2b02ad1-6a14-4b1a-bb2f-dd71e55b28e3")
-	)
-	(junction
-		(at 229.235 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a346376a-0e01-453c-a6dd-31ea598511da")
 	)
 	(junction
 		(at 177.165 108.585)
@@ -2997,7 +3013,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.075 125.095) (xy 219.075 120.65)
+			(xy 212.725 125.73) (xy 212.725 125.095)
 		)
 		(stroke
 			(width 0)
@@ -3107,16 +3123,6 @@
 	)
 	(wire
 		(pts
-			(xy 229.235 130.175) (xy 229.235 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19feeb55-158f-4044-8651-e6bfd544cc63")
-	)
-	(wire
-		(pts
 			(xy 211.455 71.755) (xy 211.455 74.93)
 		)
 		(stroke
@@ -3204,6 +3210,16 @@
 			(type default)
 		)
 		(uuid "245b3f98-6809-4aad-8d10-739598e26a4c")
+	)
+	(wire
+		(pts
+			(xy 212.725 125.095) (xy 208.915 125.095)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26b54833-ba97-46c3-9722-5b3c17830331")
 	)
 	(wire
 		(pts
@@ -3327,16 +3343,6 @@
 	)
 	(wire
 		(pts
-			(xy 229.235 120.65) (xy 229.235 122.555)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3552f309-ff80-4ad9-b601-880b33d39db2")
-	)
-	(wire
-		(pts
 			(xy 95.25 162.56) (xy 95.25 147.32)
 		)
 		(stroke
@@ -3344,6 +3350,16 @@
 			(type default)
 		)
 		(uuid "36b9ce90-8133-4da3-9bb3-f66ddc410082")
+	)
+	(wire
+		(pts
+			(xy 217.805 130.175) (xy 217.805 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "394492b2-69aa-4157-99ae-b19e4e105a9e")
 	)
 	(wire
 		(pts
@@ -3364,16 +3380,6 @@
 			(type solid)
 		)
 		(uuid "3db2e8a9-0921-4680-96d5-c643a35b4a52")
-	)
-	(wire
-		(pts
-			(xy 238.76 132.08) (xy 229.235 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3fab7e48-9530-4648-8284-d505c2c855f7")
 	)
 	(wire
 		(pts
@@ -3437,7 +3443,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.235 132.08) (xy 201.295 132.08)
+			(xy 201.295 132.08) (xy 238.76 132.08)
 		)
 		(stroke
 			(width 0)
@@ -3484,6 +3490,16 @@
 			(type default)
 		)
 		(uuid "55ef1865-dfdd-4100-81f5-95ed93f33f64")
+	)
+	(wire
+		(pts
+			(xy 225.425 122.555) (xy 225.425 130.175)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56d43aed-e4f2-4d61-9ace-4ccf47053cca")
 	)
 	(wire
 		(pts
@@ -3557,6 +3573,16 @@
 	)
 	(wire
 		(pts
+			(xy 217.805 122.555) (xy 225.425 122.555)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "664cdd81-3574-4dfd-ada8-8dbe0c3ef539")
+	)
+	(wire
+		(pts
 			(xy 92.71 167.64) (xy 106.045 167.64)
 		)
 		(stroke
@@ -3607,7 +3633,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.915 120.015) (xy 212.725 120.015)
+			(xy 208.915 120.015) (xy 210.82 120.015)
 		)
 		(stroke
 			(width 0)
@@ -3617,17 +3643,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.725 108.585) (xy 216.535 108.585)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "746c7739-3361-472f-ac27-000c72b57c9d")
-	)
-	(wire
-		(pts
-			(xy 212.725 120.015) (xy 212.725 108.585)
+			(xy 210.82 120.015) (xy 210.82 108.585)
 		)
 		(stroke
 			(width 0)
@@ -3724,16 +3740,6 @@
 			(type default)
 		)
 		(uuid "829a32a2-4401-45db-95ec-9cc8e74b5ad6")
-	)
-	(wire
-		(pts
-			(xy 208.915 125.095) (xy 219.075 125.095)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "859cde14-f56c-4ba3-a99d-2869f9d982ae")
 	)
 	(wire
 		(pts
@@ -3837,16 +3843,6 @@
 	)
 	(wire
 		(pts
-			(xy 229.235 118.745) (xy 229.235 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9391154c-8f02-4c48-a0a3-7db639a1411a")
-	)
-	(wire
-		(pts
 			(xy 63.5 110.49) (xy 55.88 110.49)
 		)
 		(stroke
@@ -3904,6 +3900,16 @@
 			(type default)
 		)
 		(uuid "98dbc5d9-4e37-496e-bce6-6410a6028e37")
+	)
+	(wire
+		(pts
+			(xy 225.425 130.175) (xy 229.235 130.175)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ad5a6c4-44ec-4ed5-b6b8-1b4eefd3499c")
 	)
 	(wire
 		(pts
@@ -4004,6 +4010,16 @@
 			(type default)
 		)
 		(uuid "afd63e01-aeb1-46c0-8e74-2e2c7358f9e0")
+	)
+	(wire
+		(pts
+			(xy 212.725 125.095) (xy 212.725 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1f71118-4620-4262-8906-25dad01f2071")
 	)
 	(wire
 		(pts
@@ -4227,6 +4243,16 @@
 	)
 	(wire
 		(pts
+			(xy 229.235 118.745) (xy 229.235 122.555)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d968607e-41a6-4640-8283-b0c2137fa8ab")
+	)
+	(wire
+		(pts
 			(xy 55.88 37.465) (xy 70.485 37.465)
 		)
 		(stroke
@@ -4337,7 +4363,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.075 120.65) (xy 229.235 120.65)
+			(xy 212.725 120.65) (xy 229.235 120.65)
 		)
 		(stroke
 			(width 0)
@@ -4387,7 +4413,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.725 108.585) (xy 203.835 108.585)
+			(xy 203.835 108.585) (xy 216.535 108.585)
 		)
 		(stroke
 			(width 0)
@@ -5707,7 +5733,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2k3"
+		(property "Value" "2k2"
 			(at 231.775 127.6349 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5969,6 +5995,99 @@
 			(project "usbpd-adapter"
 				(path "/4a647462-7ef8-4ca9-abe7-1697e001dd97/4b3bd0bf-8595-4623-908a-74aea437f66f"
 					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 217.805 126.365 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2f6ec0c9-f1eb-428b-922c-cce1b660e3d4")
+		(property "Reference" "R58"
+			(at 220.345 125.0949 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100"
+			(at 220.345 127.6349 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 219.583 126.365 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 217.805 126.365 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 217.805 126.365 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22775"
+			(at 220.345 125.0949 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "697410d4-80bd-4fea-a913-bd92ded0fe0b")
+		)
+		(pin "1"
+			(uuid "f275a98c-03ba-4d83-afe3-a172774510bb")
+		)
+		(instances
+			(project "usbpd-adapter"
+				(path "/4a647462-7ef8-4ca9-abe7-1697e001dd97/4b3bd0bf-8595-4623-908a-74aea437f66f"
+					(reference "R58")
 					(unit 1)
 				)
 			)

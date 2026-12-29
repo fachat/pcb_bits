@@ -1342,7 +1342,7 @@
 		)
 		(uuid "000fe4b6-fe7d-46f3-b12e-29447933478a")
 	)
-	(text "1.3B:\n- fix brownout detection for\n  positive voltages\n1.4A:\n- add 3.3V and 9V"
+	(text "1.3B:\n- fix brownout detection for\n  positive voltages\n1.4A:\n- add 3.3V and 9V\n1.4B:\n- fix R53 value"
 		(exclude_from_sim no)
 		(at 120.65 186.055 0)
 		(effects
@@ -1423,7 +1423,7 @@
 		)
 		(uuid "43ea8a10-a1ce-4498-a57f-afe8b03cb36c")
 	)
-	(text "USB-C Power Delivery Adapter 1.4A"
+	(text "USB-C Power Delivery Adapter 1.4B"
 		(exclude_from_sim no)
 		(at 217.805 170.18 0)
 		(effects
@@ -1586,7 +1586,7 @@
 		)
 		(uuid "a9eebfb4-2680-42b4-876e-2a80c7348748")
 	)
-	(text "USB-C-PWR-V1.4A-20260909"
+	(text "USB-C-PWR-V1.4B-20261229"
 		(exclude_from_sim no)
 		(at 210.82 177.8 0)
 		(effects
@@ -8802,7 +8802,7 @@
 				)
 			)
 		)
-		(property "Value" "4k"
+		(property "Value" "2k2"
 			(at 120.015 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8845,7 +8845,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23018"
+		(property "LCSC" "C4190"
 			(at 118.11 142.24 0)
 			(hide yes)
 			(show_name no)
