@@ -1966,7 +1966,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "USB-C Power Delivery Adapter 1.6A"
+	(text "USB-C Power Delivery Adapter 1.6B"
 		(exclude_from_sim no)
 		(at 218.44 171.45 0)
 		(effects

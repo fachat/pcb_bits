@@ -1342,9 +1342,9 @@
 		)
 		(uuid "000fe4b6-fe7d-46f3-b12e-29447933478a")
 	)
-	(text "1.3B:\n- fix brownout detection for\n  positive voltages\n1.4A:\n- add 3.3V and 9V"
+	(text "1.3B:\n- fix brownout detection for\n  positive voltages\n1.4A:\n- add 3.3V and 9V\n1.6B:\n- fix 3.3V detect limit R53"
 		(exclude_from_sim no)
-		(at 120.65 186.055 0)
+		(at 120.904 182.88 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -1423,7 +1423,7 @@
 		)
 		(uuid "43ea8a10-a1ce-4498-a57f-afe8b03cb36c")
 	)
-	(text "USB-C Power Delivery Adapter 1.6A"
+	(text "USB-C Power Delivery Adapter 1.6B"
 		(exclude_from_sim no)
 		(at 217.805 170.18 0)
 		(effects
@@ -1443,7 +1443,7 @@
 		)
 		(uuid "45832d80-0c37-43a2-a854-955be70545ef")
 	)
-	(text "+3.3V undervoltage detection\nrelies on 5V in at least close\nto 5V, Triggers at 3V"
+	(text "+3.3V undervoltage detection\nrelies on 5V in at least close\nto 5V"
 		(exclude_from_sim no)
 		(at 113.03 119.38 0)
 		(effects
@@ -1586,7 +1586,7 @@
 		)
 		(uuid "a9eebfb4-2680-42b4-876e-2a80c7348748")
 	)
-	(text "USB-C-PWR-V1.4A-20260909"
+	(text "USB-C-PWR-V1.6B-20261229"
 		(exclude_from_sim no)
 		(at 210.82 177.8 0)
 		(effects
@@ -1667,16 +1667,6 @@
 			)
 		)
 		(uuid "e024223e-e5d5-4045-a7b1-6a56dff399c3")
-	)
-	(text "R11 = R14 * (6/2.495) ~= 4k"
-		(exclude_from_sim no)
-		(at 129.54 163.83 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "ee8d76b1-2e22-4909-8ff7-274e60019ceb")
 	)
 	(text "R35 = R36 * (9/2.495) ~= 36k"
 		(exclude_from_sim no)
@@ -8802,7 +8792,7 @@
 				)
 			)
 		)
-		(property "Value" "4k"
+		(property "Value" "2k2"
 			(at 120.015 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
